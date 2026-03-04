@@ -2,7 +2,7 @@
 
 A macOS desktop app that automatically tracks how much time you spend on different learning tasks — and reminds you to check on your baby every 20 minutes.
 
-![screenshot placeholder]
+![Learning Timer screenshot](screenshot.png)
 
 ## Features
 
